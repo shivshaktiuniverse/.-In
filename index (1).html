@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shiv Shakti Universe 🔱</title>
+
+<!-- Favicon -->
+<link rel="icon" type="image/jpg" href="lock.jpg">
+
+<!-- Google Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+html{
+  scroll-behavior:smooth;
+  overflow-x:hidden;
+}
+
+body{
+  background:#000;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+/* HERO SECTION */
+
+.hero{
+  width:100%;
+  min-height:100vh;
+
+  background:
+  linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.85)),
+  url('https://media.istockphoto.com/id/1476782272/photo/adiyogi.jpg?s=1024x1024&w=is&k=20&c=rRcYoHmO-3HyGmFJy9OL2EjxLFjqALsezUiMP4Cqjb8=&auto=format&fit=crop');
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+
+  padding:40px 20px;
+}
+
+.hero-content{
+  max-width:900px;
+  animation:fadeIn 1.5s ease;
+}
+
+.logo{
+  width:150px;
+  height:150px;
+  border-radius:50%;
+  border:4px solid orange;
+  object-fit:cover;
+  box-shadow:0 0 30px rgba(255,140,0,0.7);
+  margin-bottom:30px;
+}
+
+.hero h1{
+  font-size:70px;
+  color:#ff9d00;
+  margin-bottom:20px;
+  text-shadow:0 0 20px rgba(255,140,0,0.5);
+}
+
+.hero p{
+  font-size:22px;
+  color:#ddd;
+  line-height:1.8;
+  margin-bottom:40px;
+}
+
+.hero-buttons{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:16px 35px;
+  border:none;
+  border-radius:50px;
+  font-size:18px;
+  cursor:pointer;
+  transition:0.4s;
+  font-weight:600;
+  text-decoration:none;
+  display:inline-block;
+}
+
+.btn-primary{
+  background:#ff8c00;
+  color:white;
+  box-shadow:0 0 20px rgba(255,140,0,0.5);
+}
+
+.btn-primary:hover{
+  transform:translateY(-5px);
+  background:#ff6f00;
+}
+
+.btn-secondary{
+  background:transparent;
+  color:#fff;
+  border:2px solid orange;
+}
+
+.btn-secondary:hover{
+  background:orange;
+  color:black;
+  transform:translateY(-5px);
+}
+
+/* ABOUT */
+
+.about{
+  padding:100px 8%;
+  background:#0d0d0d;
+}
+
+.about-container{
+  display:flex;
+  align-items:center;
+  gap:60px;
+  flex-wrap:wrap;
+}
+
+.about-image{
+  flex:1;
+  min-width:300px;
+}
+
+.about-image img{
+  width:100%;
+  border-radius:25px;
+  border:2px solid orange;
+  box-shadow:0 0 30px rgba(255,140,0,0.3);
+}
+
+.about-content{
+  flex:1;
+  min-width:300px;
+}
+
+.section-title{
+  font-size:45px;
+  color:#ff9d00;
+  margin-bottom:25px;
+  text-align:center;
+}
+
+.about-content p{
+  color:#cfcfcf;
+  font-size:18px;
+  line-height:1.9;
+  margin-bottom:20px;
+}
+
+/* FEATURES */
+
+.features{
+  padding:100px 8%;
+  background:#000;
+  text-align:center;
+}
+
+.features-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+  margin-top:60px;
+}
+
+.feature-card{
+  background:#111;
+  border:1px solid rgba(255,140,0,0.2);
+  padding:40px 30px;
+  border-radius:25px;
+  transition:0.4s;
+}
+
+.feature-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 30px rgba(255,140,0,0.2);
+}
+
+.feature-icon{
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.feature-card h3{
+  color:#ffb347;
+  font-size:28px;
+  margin-bottom:15px;
+}
+
+.feature-card p{
+  color:#bdbdbd;
+  line-height:1.8;
+}
+
+/* SONG SECTION */
+
+.latest-song{
+  padding:100px 8%;
+  background:#0d0d0d;
+  text-align:center;
+}
+
+.video-thumbnail{
+  position:relative;
+  max-width:1000px;
+  margin:50px auto 0;
+  border-radius:25px;
+  overflow:hidden;
+  border:3px solid orange;
+  box-shadow:0 0 40px rgba(255,140,0,0.3);
+}
+
+.video-thumbnail img{
+  width:100%;
+  display:block;
+}
+
+.play-button{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%, -50%);
+  width:110px;
+  height:110px;
+  background:rgba(255,140,0,0.9);
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:45px;
+  color:white;
+  text-decoration:none;
+  transition:0.4s;
+  box-shadow:0 0 25px rgba(255,140,0,0.8);
+}
+
+.play-button:hover{
+  transform:translate(-50%, -50%) scale(1.1);
+  background:#ff6f00;
+}
+
+.watch-btn{
+  margin-top:35px;
+}
+
+/* QUOTE */
+
+.quote{
+  padding:120px 8%;
+  text-align:center;
+
+  background:
+  linear-gradient(to right,
+  rgba(255,140,0,0.15),
+  rgba(0,0,0,1));
+}
+
+.quote h2{
+  font-size:50px;
+  line-height:1.6;
+  color:#ff9d00;
+  margin-bottom:30px;
+}
+
+.quote p{
+  color:#ddd;
+  font-size:22px;
+}
+
+/* FOOTER */
+
+footer{
+  padding:50px 20px;
+  border-top:1px solid rgba(255,140,0,0.2);
+  text-align:center;
+  background:#000;
+}
+
+.footer-logo{
+  width:80px;
+  height:80px;
+  border-radius:50%;
+  border:2px solid orange;
+  object-fit:cover;
+  margin-bottom:15px;
+}
+
+footer h3{
+  font-size:35px;
+  color:#ff9d00;
+  margin-bottom:10px;
+}
+
+footer p{
+  color:#aaa;
+  margin-bottom:20px;
+}
+
+.socials{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  flex-wrap:wrap;
+}
+
+.socials a{
+  color:#ff9d00;
+  text-decoration:none;
+  font-size:18px;
+  transition:0.3s;
+}
+
+.socials a:hover{
+  color:white;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+
+  from{
+    opacity:0;
+    transform:translateY(30px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+}
+
+/* RESPONSIVE DESIGN */
+
+/* TABLET */
+
+@media(max-width:1024px){
+
+  .hero h1{
+    font-size:55px;
+  }
+
+  .hero p{
+    font-size:20px;
+  }
+
+  .section-title{
+    font-size:40px;
+  }
+
+  .quote h2{
+    font-size:42px;
+  }
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+  .hero{
+    padding:60px 20px;
+    min-height:auto;
+  }
+
+  .hero-content{
+    width:100%;
+  }
+
+  .hero h1{
+    font-size:38px;
+    line-height:1.3;
+  }
+
+  .hero p{
+    font-size:17px;
+    line-height:1.8;
+  }
+
+  .logo{
+    width:110px;
+    height:110px;
+  }
+
+  .hero-buttons{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .btn{
+    width:100%;
+    max-width:320px;
+    font-size:16px;
+    padding:15px 20px;
+  }
+
+  .about{
+    padding:70px 20px;
+  }
+
+  .about-container{
+    flex-direction:column;
+    gap:40px;
+  }
+
+  .about-content{
+    text-align:center;
+  }
+
+  .about-content p{
+    font-size:16px;
+  }
+
+  .section-title{
+    font-size:32px;
+    line-height:1.4;
+  }
+
+  .features{
+    padding:70px 20px;
+  }
+
+  .features-grid{
+    grid-template-columns:1fr;
+  }
+
+  .feature-card{
+    padding:35px 25px;
+  }
+
+  .feature-card h3{
+    font-size:24px;
+  }
+
+  .feature-card p{
+    font-size:15px;
+  }
+
+  .latest-song{
+    padding:70px 20px;
+  }
+
+  .play-button{
+    width:75px;
+    height:75px;
+    font-size:28px;
+  }
+
+  .quote{
+    padding:80px 20px;
+  }
+
+  .quote h2{
+    font-size:30px;
+    line-height:1.5;
+  }
+
+  .quote p{
+    font-size:17px;
+  }
+
+  footer h3{
+    font-size:28px;
+  }
+
+}
+
+/* SMALL PHONES */
+
+@media(max-width:480px){
+
+  .hero h1{
+    font-size:30px;
+  }
+
+  .hero p{
+    font-size:15px;
+  }
+
+  .section-title{
+    font-size:27px;
+  }
+
+  .quote h2{
+    font-size:24px;
+  }
+
+  .btn{
+    font-size:15px;
+  }
+
+  .play-button{
+    width:65px;
+    height:65px;
+    font-size:24px;
+  }
+
+}
+
+/* EXTRA SMALL */
+
+@media(max-width:320px){
+
+  .hero h1{
+    font-size:24px;
+  }
+
+  .hero p{
+    font-size:13px;
+  }
+
+  .section-title{
+    font-size:22px;
+  }
+
+  .btn{
+    font-size:13px;
+    padding:12px 15px;
+  }
+
+  .feature-card{
+    padding:25px 15px;
+  }
+
+  .feature-card h3{
+    font-size:20px;
+  }
+
+  .feature-card p{
+    font-size:13px;
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+
+  <div class="hero-content">
+
+    <img src="lock.jpg" class="logo" alt="Logo">
+
+    <h1>Shiv Shakti Universe 🔱</h1>
+
+    <p>
+      Yeh sirf ek YouTube Channel nahi...
+      <br>
+      yeh Mahadev aur Shakti ka divya dwar hai.
+    </p>
+
+    <div class="hero-buttons">
+
+      <a href="https://youtube.com" class="btn btn-primary" target="_blank">
+        🔔 Join The Universe
+      </a>
+
+      <a href="#latest-song" class="btn btn-secondary">
+        🎵 Latest Bhakti Song
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about">
+
+  <div class="about-container">
+
+    <div class="about-image">
+
+      <img
+      src="https://images.unsplash.com/photo-1733038380465-e797628ff38b?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop"
+      alt="Adiyogi Mahadev">
+
+    </div>
+
+    <div class="about-content">
+
+      <h2 class="section-title">
+        Shiv Shakti Universe Ke Baare Mein
+      </h2>
+
+      <p>
+        Shiv Shakti Universe ek spiritual platform hai jahan aapko Mahadev,
+        Kaal Bhairav aur Sanatan Dharm ke gehre rahasya jaanne ko milte hain.
+      </p>
+
+      <p>
+        Yeh channel un logon ke liye hai jo apni aatma ko majboot banana
+        chahte hain aur bhakti ke raste par chalna chahte hain.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section class="features">
+
+  <h2 class="section-title">
+    Channel Highlights ✨
+  </h2>
+
+  <div class="features-grid">
+
+    <div class="feature-card">
+
+      <div class="feature-icon">🕉️</div>
+
+      <h3>Mahadev Rahasya</h3>
+
+      <p>
+        Mahadev aur Kaal Bhairav ke powerful secrets aur spiritual facts.
+      </p>
+
+    </div>
+
+    <div class="feature-card">
+
+      <div class="feature-icon">📿</div>
+
+      <h3>Sanatan Stories</h3>
+
+      <p>
+        Sanatan Dharm ki sachchi aur prerna dene wali kahaniyan.
+      </p>
+
+    </div>
+
+    <div class="feature-card">
+
+      <div class="feature-icon">🔥</div>
+
+      <h3>Shakti Jagran</h3>
+
+      <p>
+        Adhyatmik gyan aur energy awakening content.
+      </p>
+
+    </div>
+
+    <div class="feature-card">
+
+      <div class="feature-icon">⚡</div>
+
+      <h3>Bhakti Music</h3>
+
+      <p>
+        Powerful bhakti songs aur devotional vibes.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- LATEST SONG -->
+
+<section class="latest-song" id="latest-song">
+
+  <h2 class="section-title">
+    Latest Bhakti Song 🎵
+  </h2>
+
+  <div class="video-thumbnail">
+
+    <img src="lo.jpg" alt="Latest Song Thumbnail">
+
+    <a
+    href="https://youtu.be/oHEMvkGggrU"
+    target="_blank"
+    class="play-button">
+
+    ▶
+
+    </a>
+
+  </div>
+
+  <div class="watch-btn">
+
+    <a
+      href="https://youtu.be/oHEMvkGggrU"
+      target="_blank"
+      class="btn btn-primary">
+
+      ▶ Watch On YouTube
+
+    </a>
+
+  </div>
+
+</section>
+
+<!-- UPCOMING SONG -->
+
+<section class="latest-song" id="upcoming-song">
+
+  <h2 class="section-title">
+    Upcoming Bhakti Song 🔥
+  </h2>
+
+  <div class="video-thumbnail">
+
+    <img src="lo.jpg" alt="Upcoming Song Thumbnail">
+
+    <a
+    href="#"
+    class="play-button">
+
+    ▶
+
+    </a>
+
+  </div>
+
+  <div class="watch-btn">
+
+    <a
+      href="#"
+      class="btn btn-primary">
+
+      🎬 Watch Trailer
+
+    </a>
+
+  </div>
+
+</section>
+
+<!-- QUOTE -->
+
+<section class="quote">
+
+  <h2>
+    “Jab Shiv ka naam saath ho,
+    <br>
+    toh andhera bhi roshni ban jaata hai.”
+  </h2>
+
+  <p>
+    Adhyatmikta, bhakti aur inner power ki divya yatra ka hissa baniye.
+  </p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <img src="lock.jpg" class="footer-logo" alt="Logo">
+
+  <h3>Shiv Shakti Universe 🔱</h3>
+
+  <p>Har Har Mahadev 🚩</p>
+
+  <div class="socials">
+
+    <a href="#">YouTube</a>
+    <a href="#">Instagram</a>
+    <a href="#">Telegram</a>
+
+  </div>
+
+</footer>
+
+</body>
+</html>
